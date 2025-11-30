@@ -1,0 +1,32 @@
+CI_ENVIRONMENT = development
+app.debug = true
+
+
+app.baseURL = 'http://localhost/eventnela/public/'
+
+#--------------------------------------------------------------------
+# DATABASE
+#--------------------------------------------------------------------
+database.default.hostname = localhost
+database.default.database = eventnela
+database.default.username = root
+database.default.password =
+database.default.DBDriver = MySQLi
+database.default.DBPrefix =
+database.default.port = 3306
+
+#--------------------------------------------------------------------
+# LOGGER
+#--------------------------------------------------------------------
+logger.threshold = 4
+
+#--------------------------------------------------------------------
+# SESSION
+#--------------------------------------------------------------------
+session.driver = CodeIgniter\Session\Handlers\FileHandler
+session.savePath = writable/session
+
+#--------------------------------------------------------------------
+# ENCRYPTION
+#--------------------------------------------------------------------
+encryption.key = base64:9qQB2pJ0S3YbF2N1lKp8zAqUu3m1Ws0qT9Hp8dL4F1Q=
